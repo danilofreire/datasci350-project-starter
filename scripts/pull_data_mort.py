@@ -27,20 +27,20 @@ import requests
 # CONFIGURATION: change these four settings for your own project
 # ---------------------------------------------------------------------
 
-# The World Bank indicator code. This one is life expectancy at birth.
+# The World Bank indicator code. This one is infant mortality.
 # Browse the codes at https://data.worldbank.org/indicator
-INDICATOR = "SP.DYN.LE00.IN"
+INDICATOR = "SP.DYN.IMRT.IN"
 
 # The countries you want, as ISO three-letter codes, joined by ";".
-# BRA is Brazil, IND is India, NGA is Nigeria, USA is the United States.
-COUNTRIES = "BRA;IND;NGA;USA"
+# MEX is Mexico, USA is the United States.
+COUNTRIES = "MEX;USA"
 
 # The years to cover, written as "first:last".
-YEARS = "2000:2023"
+YEARS = "2000:2024"
 
 # A short, readable name for the output files. If you change it, change
 # the file name in report.qmd as well.
-OUTPUT_NAME = "life_expectancy"
+OUTPUT_NAME = "infant_mortality"
 
 # ---------------------------------------------------------------------
 # The rest of the script rarely needs changing

@@ -75,48 +75,66 @@ The chunk below reads the saved snapshot in `data/raw/`, not the live
 API, and draws one line chart.
 
 ```{python}
-# | label: fig-demo
-# | fig-cap: "Life expectancy at birth, 2000 to 2023. Source: World Bank."
+# | label: fig-1
+# | fig-cap: "GDP per capita and infant mortaility rate in Mexico vs. the US, 2000 to 2024. Source: World Bank."
 
 import duckdb
 import matplotlib.pyplot as plt
 
-# Read the saved snapshot. DuckDB runs SQL straight over the CSV file,
-# and .df() hands the result back as a pandas DataFrame. The file is
-# committed to the repository, so this line works on any machine, with
-# or without an internet connection. If you changed OUTPUT_NAME in
-# scripts/pull_data.py, change the file name here as well.
-data = duckdb.sql(
+gdp = duckdb.sql(
     "SELECT country, year, value "
-    "FROM 'data/raw/life_expectancy.csv' "
-    "ORDER BY country, year"
+    "FROM 'data/raw/gdp_per_capita.csv' "
+).df()
+
+mortality = duckdb.sql(
+    "SELECT country, year, value "
+    "FROM 'data/raw/infant_mortality.csv' "
+).df()
+
+data = duckdb.sql(
+    "SELECT g.country, g.year, g.value AS gdp_per_capita, m.value AS infant_mortality " 
+    "FROM gdp AS g "
+    "INNER JOIN mortality AS m ON g.country = m.country AND g.year = m.year "
+    "ORDER by g.country, g.year "
 ).df()
 
 print(f"Loaded {len(data)} rows covering {data['country'].nunique()} countries.")
 
-# Draw one line per country. groupby splits the table into one smaller
-# table per country, and the loop draws each of them in turn.
-fig, ax = plt.subplots(figsize=(7, 4))
+colors = {"Mexico": "green", "United States": "blue"}
+
+fig, ax = plt.subplots(1, 2, figsize=(12, 5))
 
 for country, subset in data.groupby("country"):
-    ax.plot(subset["year"], subset["value"], marker="o", markersize=3, label=country)
 
-ax.set_xlabel("Year")
-ax.set_ylabel("Life expectancy at birth (years)")
-ax.set_title("Life expectancy, 2000 to 2023")
-ax.legend()
-ax.grid(alpha=0.3)
+    ax[0].plot(subset["year"], subset["gdp_per_capita"], marker="o", markersize=3, label=country, color=colors[country])
+    ax[1].plot(subset["year"], subset["infant_mortality"], marker="o", markersize=3, label=country, color=colors[country])
+
+    # GDP
+    ax[0].set_xlabel("Year")
+    ax[0].set_ylabel("GDP per capita (constant 2015 US $)")
+    ax[0].set_title("GDP per Capita, 2000 to 2024")
+    ax[0].legend()
+    ax[0].grid(alpha=0.3)
+
+    # Infant Mortality
+    ax[1].set_xlabel("Year")
+    ax[1].set_ylabel("Infant (under 1) deaths per 1,000 live births")
+    ax[1].set_title("Infant Mortality Rate, 2000 to 2024")
+    ax[1].legend()
+    ax[1].grid(alpha=0.3)
 
 plt.tight_layout()
 plt.show()
 ```
 
-A short paragraph should follow every figure, saying what the reader
-should take from it. @fig-demo shows life expectancy higher in 2023 than
-in 2000 in all four countries. It fell in 2020 and 2021 in Brazil, India
-and the United States, but not in Nigeria.
+@fig-1 shows a relatively steady increasing GDP per capita for the United States, and a relatively stable GDP per capita for Mexico from 2000 to 2024. The United States consistently has a substantially higher GDP per capita than Mexico. Both countries experienced declines in GDP per capita around 2008 and 2020. Infant mortality rates declined in both countries from 2000 to 2024, with Mexico experiencing a much greater decline than the United States. Despite this, Mexico's infant mortality rate is consistently higher than the United States'.
 
 Your report needs at least two visualisations. Add the second one here.
+```{python}
+# | label: fig-2
+# | fig-cap: ""
+
+```
 
 # Limitations
 

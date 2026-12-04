@@ -1,10 +1,11 @@
 ---
-title: "Your project title goes here"
+title: "Exploring Relationahips between Infant Mortality in The United States and Mexico"
 subtitle: "DATASCI 350: Data Science Computing"
 author:
-  - "First group member"
-  - "Second group member"
-  - "Third group member"
+  - "Molly Murphy"
+  - "Mia Sager"
+  - "Aaira Agarwal"
+  - "Meghana Sivabalan"
 date: today
 lang: en-GB
 format:
@@ -32,14 +33,14 @@ Aim for 1,500 to 2,500 words, not counting code.
 
 # Research question
 
-State your research question in the first paragraph. Say what you want to
-find out, for which countries, and over which years.
+How is GDP per capita associated with infant mortality rates in Mexico and the United STates from 2000 to 2024, and to what extent does this relationship differ between the two countries?
 
-Then give the reader two or three sentences on why the question is worth
-asking, and one sentence on what you found. A reader who stops here
-should still know what the report says.
+Infant mortality rates are an important indicator of a country's overall health, economic development, and access to healthcare. By exploring the relationship between GDP per capita and infant mortality rates in Mexico and the United States from the 21st century thus far, we can gain insight into how economic growth is associated with health outcomes. Comparing these two countries can also help identify whether differences in economic conditions contribute to disparities in infant mortality rates. ADD SENTENCE ABOUT FINDINGS!!!
+
 
 # Data
+
+Our data comes from the World Bank API, utilizing the infant mortality indicator (SP.DYN.IMRT.IN) and the GDP per capita indicator (NY.GDP.PCAP.KD). We selected data from the United States and Mexico from 2000 to 2024. 
 
 Describe your data. Answer these questions.
 

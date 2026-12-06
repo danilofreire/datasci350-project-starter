@@ -1,0 +1,1356 @@
+[
+  {
+    "page": 1,
+    "pages": 1,
+    "per_page": 20000,
+    "total": 84,
+    "sourceid": "2",
+    "lastupdated": "2026-11-11"
+  },
+  [
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2025",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2024",
+      "value": 6.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2023",
+      "value": 6.5,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2022",
+      "value": 6.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2021",
+      "value": 5.9,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2020",
+      "value": 5.7,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2019",
+      "value": 5.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2018",
+      "value": 5.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2017",
+      "value": 5.1,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2016",
+      "value": 4.9,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2015",
+      "value": 4.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2014",
+      "value": 4.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2013",
+      "value": 4.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2012",
+      "value": 4.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2011",
+      "value": 4.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2010",
+      "value": 4.9,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2009",
+      "value": 5,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2008",
+      "value": 5.1,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2007",
+      "value": 5.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2006",
+      "value": 5.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "CU",
+        "value": "Cuba"
+      },
+      "countryiso3code": "CUB",
+      "date": "2005",
+      "value": 5.6,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2025",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2024",
+      "value": 27.7,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2023",
+      "value": 28.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2022",
+      "value": 29.1,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2021",
+      "value": 29.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2020",
+      "value": 30.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2019",
+      "value": 30.9,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2018",
+      "value": 31.1,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2017",
+      "value": 31.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2016",
+      "value": 31.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2015",
+      "value": 31,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2014",
+      "value": 30.9,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2013",
+      "value": 30.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2012",
+      "value": 30.6,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2011",
+      "value": 30.6,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2010",
+      "value": 30.5,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2009",
+      "value": 30.5,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2008",
+      "value": 30.5,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2007",
+      "value": 30.6,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2006",
+      "value": 30.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "DO",
+        "value": "Dominican Republic"
+      },
+      "countryiso3code": "DOM",
+      "date": "2005",
+      "value": 31,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2025",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2024",
+      "value": 39,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2023",
+      "value": 40.1,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2022",
+      "value": 41.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2021",
+      "value": 42.5,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2020",
+      "value": 43.6,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2019",
+      "value": 44.7,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2018",
+      "value": 46,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2017",
+      "value": 47.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2016",
+      "value": 48.5,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2015",
+      "value": 49.7,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2014",
+      "value": 50.9,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2013",
+      "value": 52,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2012",
+      "value": 53.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2011",
+      "value": 54.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2010",
+      "value": 79.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2009",
+      "value": 56.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2008",
+      "value": 58,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2007",
+      "value": 59.1,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2006",
+      "value": 60.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "HT",
+        "value": "Haiti"
+      },
+      "countryiso3code": "HTI",
+      "date": "2005",
+      "value": 61.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2025",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2024",
+      "value": 16.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2023",
+      "value": 16.7,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2022",
+      "value": 16.9,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2021",
+      "value": 17.1,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2020",
+      "value": 17.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2019",
+      "value": 17.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2018",
+      "value": 17.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2017",
+      "value": 17.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2016",
+      "value": 17.1,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2015",
+      "value": 17.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2014",
+      "value": 17.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2013",
+      "value": 17.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2012",
+      "value": 17.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2011",
+      "value": 17.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2010",
+      "value": 17.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2009",
+      "value": 17.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2008",
+      "value": 17.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2007",
+      "value": 17.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2006",
+      "value": 17.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "JM",
+        "value": "Jamaica"
+      },
+      "countryiso3code": "JAM",
+      "date": "2005",
+      "value": 17.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    }
+  ]
+]

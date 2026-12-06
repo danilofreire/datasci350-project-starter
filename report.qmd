@@ -33,24 +33,18 @@ Aim for 1,500 to 2,500 words, not counting code.
 
 # Research question
 
-How is GDP per capita associated with infant mortality rates in Mexico and the United STates from 2000 to 2024, and to what extent does this relationship differ between the two countries?
+How is GDP per capita associated with infant mortality rates in Mexico and the United States from 2000 to 2024, and to what extent does this relationship differ between the two countries?
 
 Infant mortality rates are an important indicator of a country's overall health, economic development, and access to healthcare. By exploring the relationship between GDP per capita and infant mortality rates in Mexico and the United States from the 21st century thus far, we can gain insight into how economic growth is associated with health outcomes. Comparing these two countries can also help identify whether differences in economic conditions contribute to disparities in infant mortality rates. ADD SENTENCE ABOUT FINDINGS!!!
 
 
 # Data
 
-Our data comes from the World Bank API, utilizing the infant mortality indicator (SP.DYN.IMRT.IN) and the GDP per capita indicator (NY.GDP.PCAP.KD). We selected data from the United States and Mexico from 2000 to 2024. 
+Our data comes from the World Bank API, utilizing the infant mortality indicator (SP.DYN.IMRT.IN) and the GDP per capita indicator (NY.GDP.PCAP.KD). We selected data from the United States and Mexico from 2000 to 2024. The mortality rate is measured in units of per 1,000 live births, while GDP per capita is measured in comparison to the US dollar in 2015. Our dataset has 50 rows, each representing a country's indactors in a given year. There is no missing data.
 
-Describe your data. Answer these questions.
+The data reached this report through the script in `scripts/pull_data.py` which pulled the data we required for our analysis and saved it in the `data/raw/` folder. Our `scripts/pull_data.py` file specified the countries, years, and indcators we needed to obtain relevant data for our project. From there, our analysis and this report utilize the data in `data/raw/`, rather than calling the API again. 
 
-- Which API did you use, and which indicator or endpoint?
-- Which countries, years, or units does your sample cover?
-- How many rows do you have, and how many values are missing?
 
-Say how the data reached this report. The script in `scripts/pull_data.py`
-called the API once and saved the response to `data/raw/`. This report
-reads that saved copy. It never calls the API itself.
 
 # Methods
 

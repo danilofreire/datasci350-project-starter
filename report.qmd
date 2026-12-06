@@ -126,9 +126,35 @@ plt.show()
 
 Your report needs at least two visualisations. Add the second one here.
 ```{python}
-# | label: fig-2
-# | fig-cap: ""
+#| label: fig-2
+#| fig-cap: "Infant mortality rate against GDP per capita in Mexico and the US, 2000 to 2024. Each point is one year, with a dashed linear trend line. Note that the axes differ between panels. Source: World Bank."
 
+import numpy as np
+
+fig, ax = plt.subplots(1, 2, figsize=(12, 5))
+
+for a, (country, subset) in zip(ax, data.groupby("country")):
+    a.scatter(subset["gdp_per_capita"], subset["infant_mortality"],
+              color=colors[country], s=30)
+
+    # Dashed linear trend line
+    slope, intercept = np.polyfit(subset["gdp_per_capita"], subset["infant_mortality"], 1)
+    x = np.linspace(subset["gdp_per_capita"].min(), subset["gdp_per_capita"].max(), 100)
+    a.plot(x, slope * x + intercept, linestyle="--", color=colors[country])
+
+    # Label the first and last year so the direction of time is visible
+    first, last = subset.iloc[0], subset.iloc[-1]
+    for row in (first, last):
+        a.annotate(int(row["year"]), (row["gdp_per_capita"], row["infant_mortality"]),
+                   textcoords="offset points", xytext=(6, 6))
+
+    a.set_title(country)
+    a.set_xlabel("GDP per capita (constant 2015 US$)")
+    a.set_ylabel("Infant (under 1) deaths per 1,000 live births")
+    a.grid(alpha=0.3)
+
+plt.tight_layout()
+plt.show()
 ```
 
 # Limitations

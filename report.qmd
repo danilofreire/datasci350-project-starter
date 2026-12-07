@@ -1,10 +1,12 @@
 ---
-title: "Your project title goes here"
+title: "Comparing Healthcare Spending and Outcomes in the United States and China"
 subtitle: "DATASCI 350: Data Science Computing"
 author:
-  - "First group member"
-  - "Second group member"
-  - "Third group member"
+  - "Andy Wang"
+  - "Bobby Hu"
+  - "Aidan Li"
+  - "James Tsai"
+  - "Kejun Lu"
 date: today
 lang: en-GB
 format:
@@ -32,102 +34,318 @@ Aim for 1,500 to 2,500 words, not counting code.
 
 # Research question
 
-State your research question in the first paragraph. Say what you want to
-find out, for which countries, and over which years.
+How have healthcare expenditure and health outcomes evolved in the United States and China between 2000 and 2023, and how do the two countries compare?
 
-Then give the reader two or three sentences on why the question is worth
-asking, and one sentence on what you found. A reader who stops here
-should still know what the report says.
+We're interested in this question because of our group's shared background in those two countries, and notably how the two's healthcare systems and policies differ. We know that healthcare expenditure and health outcomes are critical indicators of a country's well-being, so understanding the trends and differences between the United States and China can provide insights into the effectiveness of healthcare policies and investments in these two major economies.
+
+**Should add one sentence on what we found after we finish the analysis.**
 
 # Data
 
-Describe your data. Answer these questions.
+We use data from the [World Bank's World Development Indicators (WDI) API](https://data.worldbank.org/indicator), a publicly available database that provides economic, social, and development indicators across countries. Our sample covers the United States and China from 2000 to 2023.
 
-- Which API did you use, and which indicator or endpoint?
-- Which countries, years, or units does your sample cover?
-- How many rows do you have, and how many values are missing?
+We selected six indicators covering three dimensions of healthcare: expenditure, health outcomes, and funding structure.
 
-Say how the data reached this report. The script in `scripts/pull_data.py`
-called the API once and saved the response to `data/raw/`. This report
-reads that saved copy. It never calls the API itself.
+| Indicator | World Bank API Code | Unit |
+|:----------|:--------------------|:-----|
+| Current health expenditure per capita (PPP) | `SH.XPD.CHEX.PP.CD` | Current international dollars |
+| Current health expenditure as a share of GDP | `SH.XPD.CHEX.GD.ZS` | % of GDP |
+| Life expectancy at birth | `SP.DYN.LE00.IN` | Years |
+| Under-five mortality rate | `SH.DYN.MORT` | Deaths per 1,000 live births |
+| Out-of-pocket expenditure | `SH.XPD.OOPC.CH.ZS` | % of current health expenditure |
+| Domestic general government health expenditure | `SH.XPD.GHED.CH.ZS` | % of current health expenditure |
+
+: Selected World Bank indicators and their units. {#tbl-indicators}
+
+As shown in @tbl-indicators, we use purchasing power parity (PPP) to compare healthcare expenditure per capita while accounting for differences in purchasing power between the two countries, and we also included healthcare expenditure as a percentage of GDP, which provides another perspective and measures how much of the country's economic output is spent on healthcare.
+
+Our dataset contains 288 indicator observations, which covers 48 country-year combinations across six indicators. Each indicator contains 48 observations, which has annual data for both countries from 2000 to 2023. There are no missing values or duplicate country-year observations.
+
+We used Python's `requests` library in `scripts/pull_data.py` to retrieve data from the World Bank API. Both the original JSON responses and the tidy CSV files are saved in `data/raw/` and committed to our GitHub repository. This report reads exclusively from these saved files rather than making live API requests, which makes our results reproducible even if the source data are updated or the API becomes unavailable.
 
 # Methods
 
-Explain what you did with the data, in plain language, before the code
-shows how you did it.
+We mainly use a descriptive and comparative approach to compare healthcare expenditure and health outcomes between the United States and China. Rather than trying to find any causal relationship, our objective is to identify trends, differences, and associations between the two countries and the variables over time.
 
-The rubric does not reward complicated statistics. A careful set of
-descriptive statistics, correctly interpreted, scores better than an
-advanced method used incorrectly. Choose the method that fits your
-question.
+We use `duckdb` to query the saved datasets, filter observations, calculate summary statistics, and join indicators based on country codes and years where necessary. We use `pandas` for additional data manipulation and `matplotlib` to visualize our results.
+
+Our analysis is divided into four main components:
+
+1. **Healthcare Expenditure:** We examine trends in healthcare spending per capita and as a percentage of GDP, and we compare the magnitude and trend of spending between the two countries.
+
+2. **Health Outcomes:** We compare changes in life expectancy and under-five mortality to understand how health outcomes have evolved over the 24-year period.
+
+3. **Healthcare Funding Structure:** We examine the roles of government funding and out-of-pocket expenditure, and how their relative contributions have changed over time.
+
+4. **Healthcare expenditure and outcomes:** We examine whether increases in healthcare expenditure is associated with improvements in health outcomes and compare the outcomes achieved by the two countries at different spending levels.
+
+We present our findings through descriptive statistics and visualizations, including time-series comparisons and scatter plots. All analysis and visualizations can be reproduced using the Docker container included in our repository.
+
+# Data Validation
+Before conducting the analysis, we check the completeness of our datasets by examining the number of observations, countries, years, missing values and duplicate country-year combinations for each indicator.
+
+```{python}
+import duckdb
+
+df = duckdb.sql("""
+    SELECT *
+    FROM 'data/raw/*.csv'
+""").df()
+
+duckdb.sql("""
+    SELECT
+        indicator,
+        COUNT(*) AS observations,
+        COUNT(DISTINCT country_code) AS countries,
+        MIN(year) AS first_year,
+        MAX(year) AS last_year,
+        COUNT(*) - COUNT(value) AS missing_values,
+        COUNT(*) - COUNT(DISTINCT (country_code, year)) AS duplicate_rows
+    FROM df
+    GROUP BY indicator
+    ORDER BY indicator
+""").df()
+```
+
+After checking our dataset, there are 288 indicator observations, or 48 country-year combinations across six indicators. There are no missing values or duplicate
+country-year observations.
 
 # Results
 
-::: {.callout-warning}
-## Demo chunk: delete this section and replace it with your own work
+## Health Outcomes
 
-Everything between here and the end of this section is example code. It
-exists so that you can build the container and see something render on
-day one. Remove it once your own analysis works.
-:::
-
-The chunk below reads the saved snapshot in `data/raw/`, not the live
-API, and draws one line chart.
+We track two outcomes: life expectancy at birth, in years, and under-five mortality, in deaths per 1,000 live births. The code reads only the saved files in `data/raw/`, so it gives the same results on every machine.
 
 ```{python}
-# | label: fig-demo
-# | fig-cap: "Life expectancy at birth, 2000 to 2023. Source: World Bank."
-
 import duckdb
 import matplotlib.pyplot as plt
 
-# Read the saved snapshot. DuckDB runs SQL straight over the CSV file,
-# and .df() hands the result back as a pandas DataFrame. The file is
-# committed to the repository, so this line works on any machine, with
-# or without an internet connection. If you changed OUTPUT_NAME in
-# scripts/pull_data.py, change the file name here as well.
-data = duckdb.sql(
-    "SELECT country, year, value "
-    "FROM 'data/raw/life_expectancy.csv' "
-    "ORDER BY country, year"
-).df()
+life = duckdb.sql("""
+    SELECT country_code, country, year, value
+    FROM 'data/raw/life_expectancy.csv'
+    ORDER BY country, year
+""").df()
 
-print(f"Loaded {len(data)} rows covering {data['country'].nunique()} countries.")
+mortality = duckdb.sql("""
+    SELECT country_code, country, year, value
+    FROM 'data/raw/under_five_mortality.csv'
+    ORDER BY country, year
+""").df()
+```
 
-# Draw one line per country. groupby splits the table into one smaller
-# table per country, and the loop draws each of them in turn.
-fig, ax = plt.subplots(figsize=(7, 4))
+@tbl-outcomes-years joins the two outcomes on `country_code` and `year` for five years: the start and end of our sample, 2010, 2019 (before COVID-19) and 2021.
 
-for country, subset in data.groupby("country"):
+```{python}
+#| label: tbl-outcomes-years
+#| tbl-cap: "Life expectancy at birth (years) and under-five mortality (deaths per 1,000 live births), selected years."
+
+duckdb.sql("""
+    SELECT l.country,
+           l.year,
+           ROUND(l.value, 1) AS life_expectancy,
+           ROUND(m.value, 1) AS under_five_mortality
+    FROM life AS l
+    INNER JOIN mortality AS m
+        ON l.country_code = m.country_code
+       AND l.year = m.year
+    WHERE l.year IN (2000, 2010, 2019, 2021, 2023)
+    ORDER BY l.country, l.year
+""").df()
+```
+
+```{python}
+#| label: fig-outcome-trends
+#| fig-cap: "Life expectancy at birth and under-five mortality, 2000–2023. Source: World Bank, World Development Indicators."
+#| fig-subcap:
+#|   - "Life expectancy at birth"
+#|   - "Under-five mortality"
+#| layout-ncol: 2
+
+fig, ax = plt.subplots(figsize=(5, 4))
+for country, subset in life.groupby("country"):
     ax.plot(subset["year"], subset["value"], marker="o", markersize=3, label=country)
-
 ax.set_xlabel("Year")
-ax.set_ylabel("Life expectancy at birth (years)")
-ax.set_title("Life expectancy, 2000 to 2023")
+ax.set_ylabel("Years")
 ax.legend()
-ax.grid(alpha=0.3)
+plt.tight_layout()
+plt.show()
 
+fig, ax = plt.subplots(figsize=(5, 4))
+for country, subset in mortality.groupby("country"):
+    ax.plot(subset["year"], subset["value"], marker="o", markersize=3, label=country)
+ax.set_xlabel("Year")
+ax.set_ylabel("Deaths per 1,000 live births")
+ax.legend()
 plt.tight_layout()
 plt.show()
 ```
 
-A short paragraph should follow every figure, saying what the reader
-should take from it. @fig-demo shows life expectancy higher in 2023 than
-in 2000 in all four countries. It fell in 2020 and 2021 in Brazil, India
-and the United States, but not in Nigeria.
+China's life expectancy rose almost every year, from 72.3 years in 2000 to 78.0 in 2023 (@tbl-outcomes-years). US life expectancy rose more slowly, from 76.6 to 78.8 in 2019, then fell to 76.3 in 2021, during the COVID-19 pandemic, before recovering to 78.4 in 2023 (@fig-outcome-trends). The gap between the two countries shrank from 4.3 years in 2000 to 0.4 years in 2023.
 
-Your report needs at least two visualisations. Add the second one here.
+@tbl-china-ahead joins China's rows to the US rows for the same year and keeps the years in which China's life expectancy was higher.
+
+```{python}
+#| label: tbl-china-ahead
+#| tbl-cap: "Years in which life expectancy at birth was higher in China than in the United States."
+
+duckdb.sql("""
+    SELECT cn.year,
+           ROUND(cn.value, 1) AS china,
+           ROUND(us.value, 1) AS united_states
+    FROM life AS cn
+    INNER JOIN life AS us
+        ON cn.year = us.year
+    WHERE cn.country_code = 'CHN'
+      AND us.country_code = 'USA'
+      AND cn.value > us.value
+    ORDER BY cn.year
+""").df()
+```
+
+China was ahead only in 2020, 2021 and 2022. US life expectancy fell in 2020 and 2021 and began to recover in 2022, but it stayed below China's until 2023. Under-five mortality shows a similar pattern. China's rate fell every year, from 36.6 to 6.1 deaths per 1,000 live births. The US rate fell more slowly, from 8.4 to 6.5, and has stayed at 6.5 since 2018. In 2023 China's rate was lower than the US rate for the first time in our sample. These are national averages, and they describe how outcomes changed, not what caused the changes.
+
+## Healthcare Funding Structure
+
+From the year 2000 to 2023, the proportion of health spending covered by the government and the proportion paid directly by families changed in both China and America. How did the government share and the families' out-of-pocket share change in each country? These two proportions use that specific country's total current health expenditure for that year as their denominator. There are also other sources of funding for health spending. Therefore, the government share and the families' out-of-pocket share might add up to less than 100%.
+
+```{python}
+import duckdb
+import matplotlib.pyplot as plt
+
+government = duckdb.sql(
+    "SELECT country, year, value "
+    "FROM 'data/raw/government_health_expenditure.csv' "
+    "ORDER BY country, year"
+).df()
+
+out_of_pocket = duckdb.sql(
+    "SELECT country, year, value "
+    "FROM 'data/raw/out_of_pocket.csv' "
+    "ORDER BY country, year"
+).df()
+```
+
+**Government share in 2000 and 2023 (% of current health expenditure)**
+
+```{python}
+duckdb.sql("""
+    SELECT country, year, ROUND(value, 1) AS government_pct
+    FROM government
+    WHERE year IN (2000, 2023)
+    ORDER BY country, year
+""").df()
+```
+
+**Household out-of-pocket share in 2000 and 2023 (% of current health expenditure)**
+
+```{python}
+duckdb.sql("""
+    SELECT country, year, ROUND(value, 1) AS out_of_pocket_pct
+    FROM out_of_pocket
+    WHERE year IN (2000, 2023)
+    ORDER BY country, year
+""").df()
+```
+
+In China, the proportion of health spending covered by the government increased from 22% in the year 2000 to 57.1% in the year 2023, which was an increase of 35.1 percentage points. In America, this proportion increased from 44.4% to 54.0%, which was an increase of 9.6 percentage points. In the year 2023, the difference between the two countries' government shares was only 3.1 percentage points, and China's percentage exceeded America's.
+
+```{python}
+#| label: fig-funding-trends
+#| fig-cap: "Shares of current health expenditure by funding source, 2000–2023. Source: World Bank, World Development Indicators."
+#| layout-ncol: 2
+
+fig, ax = plt.subplots(figsize=(5, 4))
+for country, subset in government.groupby("country"):
+    ax.plot(subset["year"], subset["value"], marker="o", markersize=3, label=country)
+ax.set_title("Government spending")
+ax.set_xlabel("Year")
+ax.set_ylabel("Share of health spending (%)")
+ax.legend()
+plt.tight_layout()
+plt.show()
+
+fig, ax = plt.subplots(figsize=(5, 4))
+for country, subset in out_of_pocket.groupby("country"):
+    ax.plot(subset["year"], subset["value"], marker="o", markersize=3, label=country)
+ax.set_title("Household out-of-pocket spending")
+ax.set_xlabel("Year")
+ax.set_ylabel("Share of health spending (%)")
+ax.legend()
+plt.tight_layout()
+plt.show()
+```
+
+The out-of-pocket share for Chinese families reached its peak in the year 2001 (@fig-funding-trends). Over the whole research period, the out-of-pocket share for Chinese families decreased from 60.1% in the year 2000 to 32.2% in 2023. As the diagram above shows, the American out-of-pocket share also decreased from 15.1% in 2000 to 10.9% in the year 2023. Although the two countries' government shares were pretty close to each other in 2023, the proportion of health spending paid directly by Chinese families was still quite high. Based only on those percentages, we cannot determine how much those families actually paid.
+
+## Healthcare Expenditure and Outcomes
+
+In this section, we will ask if higher health spending is correlated with better health outcomes and how much each country gains in outcomes for additional dollars spent. 
+
+```{python}
+#| label: tbl-spend-outcome
+#| tbl-cap: "Health spending and outcomes in 2000 and 2023."
+
+import duckdb
+import matplotlib.pyplot as plt
+
+long = duckdb.sql("""
+    SELECT country, year, indicator, value
+    FROM 'data/raw/*.csv'
+    WHERE indicator IN ('SH.XPD.CHEX.PP.CD', 'SP.DYN.LE00.IN', 'SH.DYN.MORT')
+    ORDER BY country, year
+""").df()
+
+duckdb.sql("""
+    SELECT a.country,
+           a.indicator,
+           ROUND(a.value, 1) AS value_2000,
+           ROUND(b.value, 1) AS value_2023,
+           ROUND(b.value - a.value, 1) AS change
+    FROM long AS a
+    INNER JOIN long AS b
+        ON a.country = b.country AND a.indicator = b.indicator
+    WHERE a.year = 2000
+      AND b.year = 2023
+    ORDER BY a.indicator, a.country
+""").df()
+```
+
+```{python}
+#| label: fig-spend-outcome
+#| fig-cap: "Health spending per capita vs. life expectancy and under-five mortality in 2000 to 2023, Source: World Bank."
+
+wide = long.pivot(index = ["country", "year"], columns = "indicator", values="value").reset_index()
+
+fig, axes = plt.subplots(1, 2, figsize = (9, 4))
+
+for country, subset in wide.groupby("country"):
+    axes[0].plot(subset["SH.XPD.CHEX.PP.CD"], subset["SP.DYN.LE00.IN"], marker = "o", markersize = 3, label = country)
+    axes[1].plot(subset["SH.XPD.CHEX.PP.CD"], subset["SH.DYN.MORT"], marker = "o", markersize = 3, label = country)
+
+axes[0].set_ylabel("Life expectancy at birth (years)")
+axes[1].set_ylabel("Under-five mortality (per 1,000 live births)")
+
+for ax in axes:
+    ax.set_xscale("log")
+    ax.set_xlabel("Health spending per capita (PPP $, log scale)")
+    ax.grid(alpha = 0.3)
+
+axes[0].legend()
+plt.tight_layout()
+plt.show()
+```
+
+As we can see from @tbl-spend-outcome from 2000 to 2023, China's spending increased about 11 times from 130 to 1,487 PPP dollars. Life expectancy increased by 5.7 years and the under-five mortality fell from 36.6 to 6.1 deaths per 1,000 births. US, on the other hand, increased spending by three times from 4,549 to 13,473 PPP dollars. Life expectancy rose by only 1.7 years and the under-five mortality fell from 8.4 to 6.5. If we put this per dollar, China gained about 4.2 years of life expectancy for each extra 1,000 dollars per person while the US only gained about 0.2 years. This shows us that both countries spent much more money on health in 2023 than 2000, but China's outcomes were far more successful.
+
+Now if we take a look at @fig-spend-outcome, we are able to analyze this pattern over time. China's line seems to be climbing steeply with increasing spending, while the US's line is much flatter and even falls in 2020 and 2021 due to COVID-19 (even though spending continues to rise). What's most interesting is that in 2023, the US was spending around nine times more per person than China, but the life expectancy was around the same (78.4 vs. 78.0 years). This may be due to diminishing returns as China started from a much worse position in 2000, while the US was already near the top. These patterns are purely an association and do not prove or disprove the effectiveness of spending.
 
 # Limitations
 
-Be honest about what your data and your method cannot tell you.
+We cannot utilize this analysis to prove spending causes better health outcomes since it is more correlation rather than causation. We can explain these results using multiple confounding variables. For example, health outcomes are additionally dependent on income, education, and medical technology that have also likely risen during our studied timeframe. This makes it especially hard to determine which factor impacted health outcomes the most. 
 
-Useful things to write about:
+Beyond this, we have only compared data between two countries, meaning we cannot directly apply our findings to other places of the world. Other countries have different starting points, backgrounds, and trends that have to be independently analyzed to generalize our conclusions. Similarly, it's important to note that the COVID-19 years distort data, especially in the United States. Different countries may report data from this era differently, making these trends harder to fully interpret.
 
-- Country-years with no measurement, and what dropping them does to your
-  comparison.
-- Indicators that measure something narrower than their name suggests.
-- Correlations you cannot read as causal, and why.
+Lastly, the indicators we analyze do not fully represent health outcomes. Life expectancy and child mortality can be argued to represent survival of a country more than the quality of life and care, though they are highly correlated. As stated previously, different countries also report data differently, especially in healthcare, making it hard to fairly make comparisons. 
 
 # Conclusion
 
@@ -139,6 +357,9 @@ what you would need in order to go further.
 State how your group used AI tools. Name each tool. Say which parts of
 the work it touched, for example drafting code, debugging an error, or
 editing prose.
+- Andy Wang: used Github Copilot suggest code to help with data validation code and written language; used ChatGPT to help solve the issue regarding my pull data python script code as initially it didn't work, as well as help fix my problems with Docker when I initially ran it.
+- Aidan Li: Asked Claude AI how to join a table with itself in the "Health spending and outcomes in 2000 and 2023" table. Attempted to build the figure with the original "long" table, errored, and Claude AI helped debug with `wide = long.pivot(index = ["country", "year"], columns = "indicator", values="value").reset_index()`
+- Kejun Lu: I used ChatGPT to find the lectures I needed, help write and check my code for Component 3, troubleshoot a rendering error, and fix the grammar in my paragraphs.
 
 Every group member must be able to explain any part of this submission.
 
@@ -146,6 +367,7 @@ Every group member must be able to explain any part of this submission.
 
 Say who did what. One or two sentences per person is enough.
 
-- First group member: wrote the pull script, cleaned the data.
-- Second group member: built the figures, wrote the results section.
+- Andy Wang: set up the shared GitHub repository, came up with the research question and the sub-questions, and revised the data collection script to retrieve all six indicators dara. Cleaned and validated the datasets, tested the Docker container, and wrote the Data and Methods and Data Validation sections.
+- Aidan Li: Analyzed the relationship between healthcare spending and health outcomes and built/wrote the DuckDB queries and interpretation in the "Healthcare Expenditure and Outcomes"  section. Additionally wrote the limitations section.
+- Kejun Lu: Compared government and household out-of-pocket spending shares in China and the United States and interpreted how they changed from 2000 to 2023.
 - Third group member: set up the container, edited the final report.

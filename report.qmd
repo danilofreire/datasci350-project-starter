@@ -48,13 +48,11 @@ The data reached this report through the script in `scripts/pull_data.py` which 
 
 # Methods
 
-Explain what you did with the data, in plain language, before the code
-shows how you did it.
+To determine the relationship between GDP per capita and infant mortality rates, we used DuckDB to join the two datasets based on country and year. This allowed us to compare both indicators for each country within the same year.
 
-The rubric does not reward complicated statistics. A careful set of
-descriptive statistics, correctly interpreted, scores better than an
-advanced method used incorrectly. Choose the method that fits your
-question.
+For the first visualization, we used Matplotlib to create two line graphs that examine changes in GDP per capita and infant mortality rates from 2000 to 2024. This allowed us to identify trends over time and compare the extent to which each indicator changed in both Mexico and the United States.
+
+For the second visualization, we created two scatterplots for Mexico and the United States to look at the relationship between GDP per capita and infant mortality rates within each country. Each point represents the GDP per capita and infant mortality rate for a given year. We used NumPy to calculate the slope and intercept of a linear trend line for each country to determine the direction of the relationship between the two indicators. Also, we specifically labelled the first and last years for a visualization of how the relationship changed over time.
 
 # Results
 
@@ -156,6 +154,7 @@ for a, (country, subset) in zip(ax, data.groupby("country")):
 plt.tight_layout()
 plt.show()
 ```
+@fig-2 shows the relationship between GDP per capita and infant mortality rates in Mexico and the United States. However, the data points for the United States appear to follow a more linear trend compared to Mexico, which suggests that it has a stronger linear relationship between the two indicators. Mexico experienced a decline in infant mortality rates from 24 to 12.1 deathers per 1,000 live births even though it had a relatively small increase in GDP per capita from about $9,582 to $10,284. In comparison, the United States had experienced a decline in infant mortality rates from 7.1 to 5.5 deaths per 1,000 live births, while GDP per capita had increased from about $48,616 to $66,857. Also, infant mortality rates in the United States had remained at 5.5 deaths per 1,000 live births from 2019 to 2024 even though it had an overall increase in GDP per capita during this time. These differenes suggest that even though higher GDP per capita is generally associated with lower infant mortality rates, economic growth by itself does not account for the decrease in infant mortality rates that is observed in both of the countries.
 
 # Limitations
 
@@ -167,6 +166,12 @@ Useful things to write about:
   comparison.
 - Indicators that measure something narrower than their name suggests.
 - Correlations you cannot read as causal, and why.
+
+Although our analysis shows a negative relationship between GDP per capita and infant morality rates in both Mexico and the United States, a limitation is that the relationship that is observed between the two indicator does not convey causation. Both the GDP per capita and infant mortality rates had changed over time, which makes it difficult to determine if the decline in infant mortality rates is due to economic growth or other changes that had occurred during this time.
+
+Another limitation is that our analysis doesn't account for other factors that can affect infant mortality rates such as access to health care and government healthcare policies. This could explain who Mexico had a signficant decline in infant mortality rates even though it had only a small increase in GDP per capita. 
+
+Also, the GDP per capita and infant mortality rates are considered at the national level. The GDP per capita and infant mortality rates don't account for invidual differences such as income distribution within each country or differences in indivudals from different socioeconomic backgrounds. Thus, the relationship that is observed cannot accurately describe the relationship at an individual level.
 
 # Conclusion
 

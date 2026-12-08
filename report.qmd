@@ -73,7 +73,8 @@ advanced method used incorrectly. Choose the method that fits your
 question.
 
 First, we wanted to observe trends in the percentage of women who received prenatal care in these countries. We did this 
-by plotting a line graph showing the percentage of women who received prenatal care to year, based on each country. That is shown in @fig-first.  
+by plotting a line graph showing the percentage of women who received prenatal care to year, based on each country. That is shown in @fig-first.
+The data demonstrates trends from 2000 to up to 2019 for these countries, and we also included the specific points. 
 
 
 # Results
@@ -116,6 +117,10 @@ A limitation that is worthy of noticing is that within the prenatal care data, t
 Also, not every year from 2000 has a percentage of women reported. For example,in Afghanistan, the years 2004-2005, 2007, 2009, 2013, 2016, and 2019
 do not have data to report for the metrics. It affects our comparison because for those years where data is missing, it is challenging to draw conclusions
 on whether certain countries have higher/lower percentages at particular times, as well as hard to make 100%-confident assumptions about overall trends. 
+
+Additionally, given that this is reported data and we were not able to manipulate or control conditions, we therefore are not able to exactly pinpoint causation
+(ex: increases in the percentage of women with access to prenatal care affects/causes changes in mortality rates). We can only draw correlational conclusions from 
+this analysis. 
 
 Be honest about what your data and your method cannot tell you.
 

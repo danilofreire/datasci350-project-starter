@@ -35,7 +35,7 @@ Aim for 1,500 to 2,500 words, not counting code.
 
 The primary questions were: "How does the percentage of women receiving prenatal care, as well as child and infant mortality rates, change over time"?, 
 with a focus on looking more closely at the correlation between the mortality metrics and the percentage of women receiving prenatal care. We were interested 
-in narrowing our analysis to Afghanistan, Bangladesh, Nepal, and Pakistan, from 2005 to up to 2019/2020. We would like to determine how those indicators have changed over the twenty-first century.
+in narrowing our analysis to Afghanistan, Bangladesh, Nepal, and Pakistan, from 2000 to up to 2019/2020. We would like to determine how those indicators have changed over the twenty-first century.
 especially given the advancements in medicine and science towards improving maternal outcomes. 
 
 The research question is worth inquiring because while such advancments exist today, there potentially are still global disparities in prenatal care education and accessibility, 
@@ -45,22 +45,11 @@ looking at the mortality rates. We found out how the percentage of women who rec
 
 # Data
 
-Describe your data. Answer these questions.
+Our data came from the World Bank Indicators API and used indicators for percentage of pregnant mothers who received prenatal care and mortality rates for newborns (28 days or less), infants (1 year or less), and children (5 years or less). The mortality rates are all expressed as deaths per 1,000 live births. We wanted to explore the general trend in the South Asia, so we chose the 4 countries in the region with good availability of data and general changes in prenatal care access. For these purposes, we selected Afghanistan, Bangladesh, Nepal, and Pakistan. Our script pulled from the API for the period 2000 to 2020, though there was no available data for 2020.
 
-- Which API did you use, and which indicator or endpoint?
-- Which countries, years, or units does your sample cover?
-- How many rows do you have, and how many values are missing?
+The cleaned data contains 38 rows. The dataframe does not have explicit NA values, but given the 21-year time period and 4 countries, we would expect 84 rows. Each missing row indicates a year of data missing for a single country. Afghanistan is missing 10 rows, Bangladesh is missing 9, Nepal is missing 13, and Pakistan is missing 14.
 
-Say how the data reached this report. The script in `scripts/pull_data.py`
-called the API once and saved the response to `data/raw/`. This report
-reads that saved copy. It never calls the API itself.
-
-
-Our data came from the World Bank Indicators API and used indicators for percentage of pregnant mothers who received prenatal care and mortality rates for newborns (28 days or less), infants (1 year or less), and children (5 years or less). We wanted to explore the general trend in the Caribbean, so we chose the 4 most populated independent countries in the region: Haiti, Cuba, the Dominican Republic, and Jamaica. Our data covers the period 2005 to 2025.
-
-The cleaned data contains [X] rows with [X] values missing. Most notably, the years [X] for [X countries] are missing for prenatal care percentage.
-
-The data reached the report by reading the data/raw/ folder, which received the data as csv and JSON files from scripts/pull_data.py scripts, which called the API with our specified indicators, years of interest, and countries.
+The data reached the report by reading the data/raw/ folder, which received the data as csv and JSON files from scripts/pull_data.py scripts, which called the API with our specified indicators, years of interest, and countries (called by executing the pull_data script from the top of the repository).
 
 # Methods
 
@@ -201,6 +190,6 @@ Say who did what. One or two sentences per person is enough.
 
 - Joanna: I wrote the introduction section and did the code visualization for the first figure, as well as its description. 
 I also contributed to the limitations and AI statement. 
-- First group member: wrote the pull script, cleaned the data.
+- Elijah: I set up the repository, edited pull.py, and executed the API call for the data. I also wrote the data description and tested other's members code chunks to ensure reproducibility.
 - Second group member: built the figures, wrote the results section.
 - Third group member: set up the container, edited the final report.

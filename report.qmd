@@ -70,6 +70,9 @@ First, we wanted to observe trends in the percentage of women who received prena
 by plotting a line graph showing the percentage of women who received prenatal care to year, based on each country. That is shown in @fig-first.
 The data demonstrates trends from 2000 to up to 2019 for these countries, and we also included the specific points. 
 
+To examine the relationship between prenatal care and child mortality, we created three scatterplots using 38 country year observations. Prenatal 
+care coverage was plotted on the horizontal axis and each mortality indicator on the vertical axis, with observations grouped by country. We also 
+calculated descriptive statistics and Pearson correlation coefficients to assess the direction and strength of these relationships.
 
 # Results
 
@@ -103,7 +106,50 @@ were sharp decrease in the percentage of women receiving prenatal care in Afghan
 factors during that time. It also appears that by 2018, the countries have accomplished percentages between 65-91%, suggesting that 
 majority of women do receive prenatal care. 
 
-Your report needs at least two visualisations. Add the second one here.
+## Relationship between prenatal care and mortality
+
+To further investigate the relationship between prenatal care and child mortality, we created three scatterplots comparing prenatal 
+care coverage with neonatal, infant, and under five mortality rates. Each point represents a country year observation, with different 
+colours distinguishing the four countries.
+
+```{python}
+#| label: fig-mortality-scatter
+#| fig-cap: "Relationship between prenatal care coverage and child mortality in South Asia."
+#| echo: true
+
+import pandas as pd
+import matplotlib.pyplot as plt
+
+combined = pd.read_csv("data/processed/combined_data.csv")
+
+indicators = ["neonatal_mortality", "infant_mortality", "under_five_mortality"]
+titles = ["Neonatal mortality", "Infant mortality", "Under-five mortality"]
+
+fig, axes = plt.subplots(1, 3, figsize=(15, 5), sharey=True)
+
+for ax, indicator, title in zip(axes, indicators, titles):
+    for country, subset in combined.groupby("country"):
+        ax.scatter(subset["prenatal_care"], subset[indicator], label=country)
+
+    ax.set_title(title)
+    ax.set_xlabel("Prenatal care (%)")
+    ax.grid(alpha=0.3)
+
+axes[0].set_ylabel("Deaths per 1,000 live births")
+axes[2].legend()
+
+plt.tight_layout()
+plt.show()
+```
+
+The relationship between prenatal care coverage and child mortality is shown in the figure above. Our statistical analysis 
+indicates a negative relationship between prenatal care coverage and all three mortality indicators. The Pearson correlation coefficients 
+were -0.571 for neonatal mortality, -0.573 for infant mortality, and -0.661 for under-five mortality. Among the three indicators, 
+under five mortality demonstrated the strongest negative relationship with prenatal care coverage. However, differences between countries 
+are also important to note. For instance, Pakistan had the highest average prenatal care coverage at 63.81%, but its average under five mortality 
+rate remained relatively high at 85.31 deaths per 1,000 live births. In comparison, Nepal had a slightly lower average prenatal care coverage of 
+60.15%, but a considerably lower under five mortality rate of 49.63. These differences suggest that prenatal care alone does not fully explain 
+variations in mortality rates and that other socioeconomic and other healthcare related factors may also play an important role.
 
 ## Statistical analysis
 ```{python}
@@ -174,8 +220,23 @@ Useful things to write about:
 
 # Conclusion
 
-Answer the question you asked at the top. Say what you found, and say
-what you would need in order to go further.
+Our research examined the relationship between prenatal care coverage and neonatal, infant, and under five mortality rates across Afghanistan, Bangladesh, Nepal, 
+and Pakistan between 2000 and 2020. Overall, our analysis demonstrated considerable improvements in prenatal care coverage across the four South Asian countries, 
+particularly in Bangladesh, Nepal, and Pakistan. Although the extent and consistency of these improvements varied considerably by country, the general trend reflects progress 
+in maternal healthcare coverage throughout the period studied.
+
+Based on our 38 country year observations, we found a negative correlation between prenatal care coverage and all three mortality indicators. Under five mortality 
+showed the strongest negative correlation (-0.661), followed by infant mortality (-0.573) and neonatal mortality (-0.571). These findings suggest that higher 
+percentages of women receiving prenatal care are generally associated with better child health outcomes. Anyways, differences between countries, particularly 
+Pakistan and Nepal, demonstrate that higher prenatal care coverage does not necessarily translate into proportionally lower mortality rates.
+
+While our findings support the existence of a relationship between prenatal care and child mortality, we can't establish causation. Factors such as economic
+development, healthcare infrastructure, maternal education, nutrition, and access to medical services may also influence these outcomes. Furthermore, the limited 
+availability of prenatal care data also restricted our ability to make consistent comparisons across countries and years.
+
+To further investigate this relationship, future research could incorporate additional socioeconomic and healthcare indicators, expand the sample to other 
+South Asian countries, and use more comprehensive annual data. Lastly, our findings highlight the potential importance of prenatal healthcare in improving child 
+health outcomes while recognising that reducing mortality requires addressing a broader range of economic, social, and healthcare challenges.
 
 # Use of AI
 
@@ -196,5 +257,6 @@ Say who did what. One or two sentences per person is enough.
 - Joanna: I wrote the introduction section and did the code visualization for the first figure, as well as its description. 
 I also contributed to the limitations and AI statement. 
 - Elijah: I set up the repository, edited pull.py, and executed the API call for the data. I also wrote the data description and tested other's members code chunks to ensure reproducibility.
-- Second group member: built the figures, wrote the results section.
+- Julian: I added the second visualization comparing prenatal care coverage with neonatal, infant, and under five mortality
+rates. I interpreted the statistical results and contributed to the methods section and conclusion.
 - Third group member: set up the container, edited the final report.

@@ -14,92 +14,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
-      "date": "2025",
-      "value": null,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "CU",
-        "value": "Cuba"
-      },
-      "countryiso3code": "CUB",
-      "date": "2024",
-      "value": 6.8,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "CU",
-        "value": "Cuba"
-      },
-      "countryiso3code": "CUB",
-      "date": "2023",
-      "value": 6.5,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "CU",
-        "value": "Cuba"
-      },
-      "countryiso3code": "CUB",
-      "date": "2022",
-      "value": 6.2,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "CU",
-        "value": "Cuba"
-      },
-      "countryiso3code": "CUB",
-      "date": "2021",
-      "value": 5.9,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "CU",
-        "value": "Cuba"
-      },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2020",
-      "value": 5.7,
+      "value": 54.9,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -110,12 +30,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2019",
-      "value": 5.4,
+      "value": 56.6,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -126,12 +46,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2018",
-      "value": 5.2,
+      "value": 58.3,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -142,12 +62,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2017",
-      "value": 5.1,
+      "value": 60.1,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -158,12 +78,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2016",
-      "value": 4.9,
+      "value": 61.9,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -174,12 +94,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2015",
-      "value": 4.8,
+      "value": 64,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -190,12 +110,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2014",
-      "value": 4.8,
+      "value": 66.2,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -206,12 +126,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2013",
-      "value": 4.8,
+      "value": 68.6,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -222,12 +142,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2012",
-      "value": 4.8,
+      "value": 71.2,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -238,12 +158,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2011",
-      "value": 4.8,
+      "value": 74,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -254,12 +174,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2010",
-      "value": 4.9,
+      "value": 76.9,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -270,12 +190,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2009",
-      "value": 5,
+      "value": 80.1,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -286,12 +206,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2008",
-      "value": 5.1,
+      "value": 83.4,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -302,12 +222,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2007",
-      "value": 5.2,
+      "value": 86.8,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -318,12 +238,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2006",
-      "value": 5.4,
+      "value": 90.3,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -334,12 +254,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2005",
-      "value": 5.6,
+      "value": 93.8,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -350,12 +270,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "DOM",
-      "date": "2025",
-      "value": null,
+      "countryiso3code": "AFG",
+      "date": "2004",
+      "value": 97.4,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -366,12 +286,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "DOM",
-      "date": "2024",
-      "value": 27.7,
+      "countryiso3code": "AFG",
+      "date": "2003",
+      "value": 100.8,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -382,12 +302,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "DOM",
-      "date": "2023",
-      "value": 28.4,
+      "countryiso3code": "AFG",
+      "date": "2002",
+      "value": 104.3,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -398,12 +318,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "DOM",
-      "date": "2022",
-      "value": 29.1,
+      "countryiso3code": "AFG",
+      "date": "2001",
+      "value": 107.5,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -414,11 +334,107 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "DOM",
-      "date": "2021",
+      "countryiso3code": "AFG",
+      "date": "2000",
+      "value": 110.6,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "BD",
+        "value": "Bangladesh"
+      },
+      "countryiso3code": "BGD",
+      "date": "2020",
+      "value": 24.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "BD",
+        "value": "Bangladesh"
+      },
+      "countryiso3code": "BGD",
+      "date": "2019",
+      "value": 25.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "BD",
+        "value": "Bangladesh"
+      },
+      "countryiso3code": "BGD",
+      "date": "2018",
+      "value": 26.2,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "BD",
+        "value": "Bangladesh"
+      },
+      "countryiso3code": "BGD",
+      "date": "2017",
+      "value": 27.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "BD",
+        "value": "Bangladesh"
+      },
+      "countryiso3code": "BGD",
+      "date": "2016",
+      "value": 28.5,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "BD",
+        "value": "Bangladesh"
+      },
+      "countryiso3code": "BGD",
+      "date": "2015",
       "value": 29.8,
       "unit": "",
       "obs_status": "",
@@ -430,108 +446,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
-      "date": "2020",
-      "value": 30.4,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
-      },
-      "countryiso3code": "DOM",
-      "date": "2019",
-      "value": 30.9,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
-      },
-      "countryiso3code": "DOM",
-      "date": "2018",
-      "value": 31.1,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
-      },
-      "countryiso3code": "DOM",
-      "date": "2017",
-      "value": 31.2,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
-      },
-      "countryiso3code": "DOM",
-      "date": "2016",
-      "value": 31.2,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
-      },
-      "countryiso3code": "DOM",
-      "date": "2015",
-      "value": 31,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
-      },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2014",
-      "value": 30.9,
+      "value": 31.2,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -542,12 +462,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2013",
-      "value": 30.8,
+      "value": 32.6,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -558,12 +478,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2012",
-      "value": 30.6,
+      "value": 33.9,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -574,12 +494,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2011",
-      "value": 30.6,
+      "value": 35.3,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -590,12 +510,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2010",
-      "value": 30.5,
+      "value": 36.8,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -606,12 +526,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2009",
-      "value": 30.5,
+      "value": 38.3,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -622,12 +542,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2008",
-      "value": 30.5,
+      "value": 40,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -638,12 +558,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2007",
-      "value": 30.6,
+      "value": 41.8,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -654,12 +574,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2006",
-      "value": 30.8,
+      "value": 43.8,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -670,139 +590,11 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2005",
-      "value": 31,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2025",
-      "value": null,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2024",
-      "value": 39,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2023",
-      "value": 40.1,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2022",
-      "value": 41.3,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2021",
-      "value": 42.5,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2020",
-      "value": 43.6,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2019",
-      "value": 44.7,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2018",
       "value": 46,
       "unit": "",
       "obs_status": "",
@@ -814,12 +606,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "HTI",
-      "date": "2017",
-      "value": 47.2,
+      "countryiso3code": "BGD",
+      "date": "2004",
+      "value": 48.3,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -830,12 +622,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "HTI",
-      "date": "2016",
-      "value": 48.5,
+      "countryiso3code": "BGD",
+      "date": "2003",
+      "value": 50.8,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -846,12 +638,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "HTI",
-      "date": "2015",
-      "value": 49.7,
+      "countryiso3code": "BGD",
+      "date": "2002",
+      "value": 53.6,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -862,12 +654,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "HTI",
-      "date": "2014",
-      "value": 50.9,
+      "countryiso3code": "BGD",
+      "date": "2001",
+      "value": 56.6,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -878,12 +670,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "HTI",
-      "date": "2013",
-      "value": 52,
+      "countryiso3code": "BGD",
+      "date": "2000",
+      "value": 59.8,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -894,220 +686,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
-      "date": "2012",
-      "value": 53.2,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2011",
-      "value": 54.4,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2010",
-      "value": 79.3,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2009",
-      "value": 56.8,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2008",
-      "value": 58,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2007",
-      "value": 59.1,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2006",
-      "value": 60.4,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2005",
-      "value": 61.8,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "JM",
-        "value": "Jamaica"
-      },
-      "countryiso3code": "JAM",
-      "date": "2025",
-      "value": null,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "JM",
-        "value": "Jamaica"
-      },
-      "countryiso3code": "JAM",
-      "date": "2024",
-      "value": 16.4,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "JM",
-        "value": "Jamaica"
-      },
-      "countryiso3code": "JAM",
-      "date": "2023",
-      "value": 16.7,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "JM",
-        "value": "Jamaica"
-      },
-      "countryiso3code": "JAM",
-      "date": "2022",
-      "value": 16.9,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "JM",
-        "value": "Jamaica"
-      },
-      "countryiso3code": "JAM",
-      "date": "2021",
-      "value": 17.1,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SP.DYN.IMRT.IN",
-        "value": "Mortality rate, infant (per 1,000 live births)"
-      },
-      "country": {
-        "id": "JM",
-        "value": "Jamaica"
-      },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2020",
-      "value": 17.2,
+      "value": 25.9,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1118,12 +702,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2019",
-      "value": 17.2,
+      "value": 27.1,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1134,12 +718,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2018",
-      "value": 17.2,
+      "value": 28.3,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1150,12 +734,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2017",
-      "value": 17.2,
+      "value": 29.6,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1166,12 +750,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2016",
-      "value": 17.1,
+      "value": 31,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1182,12 +766,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2015",
-      "value": 17.2,
+      "value": 32.4,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1198,12 +782,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2014",
-      "value": 17.2,
+      "value": 33.9,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1214,12 +798,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2013",
-      "value": 17.3,
+      "value": 35.4,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1230,12 +814,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2012",
-      "value": 17.3,
+      "value": 36.9,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1246,12 +830,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2011",
-      "value": 17.3,
+      "value": 38.5,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1262,12 +846,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2010",
-      "value": 17.4,
+      "value": 40.1,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1278,12 +862,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2009",
-      "value": 17.4,
+      "value": 41.7,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1294,12 +878,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2008",
-      "value": 17.4,
+      "value": 43.3,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1310,12 +894,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2007",
-      "value": 17.4,
+      "value": 45,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1326,12 +910,12 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2006",
-      "value": 17.3,
+      "value": 46.9,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1342,12 +926,428 @@
         "value": "Mortality rate, infant (per 1,000 live births)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "NPL",
       "date": "2005",
-      "value": 17.3,
+      "value": 48.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "NP",
+        "value": "Nepal"
+      },
+      "countryiso3code": "NPL",
+      "date": "2004",
+      "value": 51,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "NP",
+        "value": "Nepal"
+      },
+      "countryiso3code": "NPL",
+      "date": "2003",
+      "value": 53.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "NP",
+        "value": "Nepal"
+      },
+      "countryiso3code": "NPL",
+      "date": "2002",
+      "value": 56,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "NP",
+        "value": "Nepal"
+      },
+      "countryiso3code": "NPL",
+      "date": "2001",
+      "value": 58.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "NP",
+        "value": "Nepal"
+      },
+      "countryiso3code": "NPL",
+      "date": "2000",
+      "value": 62,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2020",
+      "value": 54.6,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2019",
+      "value": 56.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2018",
+      "value": 58.1,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2017",
+      "value": 59.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2016",
+      "value": 61.7,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2015",
+      "value": 63.6,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2014",
+      "value": 65.5,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2013",
+      "value": 67.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2012",
+      "value": 69.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2011",
+      "value": 71.1,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2010",
+      "value": 72.8,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2009",
+      "value": 74.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2008",
+      "value": 75.9,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2007",
+      "value": 77.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2006",
+      "value": 78.6,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2005",
+      "value": 80,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2004",
+      "value": 81.4,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2003",
+      "value": 83,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2002",
+      "value": 84.7,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2001",
+      "value": 86.6,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SP.DYN.IMRT.IN",
+        "value": "Mortality rate, infant (per 1,000 live births)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2000",
+      "value": 88.8,
       "unit": "",
       "obs_status": "",
       "decimal": 0

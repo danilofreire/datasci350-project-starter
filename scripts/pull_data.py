@@ -33,10 +33,10 @@ INDICATORS = ["SH.STA.ANVC.ZS","SH.DYN.NMRT","SH.DYN.MORT","SP.DYN.IMRT.IN"]
 
 # The countries you want, as ISO three-letter codes, joined by ";".
 # BRA is Brazil, IND is India, NGA is Nigeria, USA is the United States.
-COUNTRIES = "HTI;CUB;JAM;DOM"
+COUNTRIES = "AFG;BGD;PAK;NPL"
 
 # The years to cover, written as "first:last".
-YEARS = "2005:2025"
+YEARS = "2000:2020"
 
 # A short, readable name for the output files. If you change it, change
 # the file name in report.qmd as well.

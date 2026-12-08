@@ -45,11 +45,16 @@ looking at the mortality rates. We found out how the percentage of women who rec
 
 # Data
 
-Our data came from the World Bank Indicators API and used indicators for percentage of pregnant mothers who received prenatal care and mortality rates for newborns (28 days or less), infants (1 year or less), and children (5 years or less). The mortality rates are all expressed as deaths per 1,000 live births. We wanted to explore the general trend in the South Asia, so we chose the 4 countries in the region with good availability of data and general changes in prenatal care access. For these purposes, we selected Afghanistan, Bangladesh, Nepal, and Pakistan. Our script pulled from the API for the period 2000 to 2020, though there was no available data for 2020.
+Our data came from the World Bank Indicators API and used indicators for percentage of pregnant mothers who received prenatal care and mortality rates for newborns (28 days or less),
+infants (1 year or less), and children (5 years or less). The mortality rates are all expressed as deaths per 1,000 live births. We wanted to explore the general trend in South 
+Asia, so we chose the 4 countries in the region with good availability of data and general changes in prenatal care access. For these purposes, we selected Afghanistan, Bangladesh, 
+Nepal, and Pakistan. Our script pulled from the API for the period 2000 to 2020, though there was no available data for 2020.
 
-The cleaned data contains 38 rows. The dataframe does not have explicit NA values, but given the 21-year time period and 4 countries, we would expect 84 rows. Each missing row indicates a year of data missing for a single country. Afghanistan is missing 10 rows, Bangladesh is missing 9, Nepal is missing 13, and Pakistan is missing 14.
+The cleaned data contains 38 rows. The dataframe does not have explicit NA values, but given the 21-year time period and 4 countries, we would expect 84 rows. Each missing row
+indicates a year of data missing for a single country. Afghanistan is missing 10 rows, Bangladesh is missing 9, Nepal is missing 13, and Pakistan is missing 14.
 
-The data reached the report by reading the data/raw/ folder, which received the data as csv and JSON files from scripts/pull_data.py scripts, which called the API with our specified indicators, years of interest, and countries (called by executing the pull_data script from the top of the repository).
+The data reached the report by reading the data/raw/ folder, which received the data as csv and JSON files from scripts/pull_data.py scripts, which called the API with our 
+specified indicators, years of interest, and countries (called by executing the pull_data script from the top of the repository).
 
 # Methods
 

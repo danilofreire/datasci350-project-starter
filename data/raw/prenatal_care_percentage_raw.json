@@ -14,90 +14,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
-      "date": "2025",
-      "value": null,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SH.STA.ANVC.ZS",
-        "value": "Pregnant women receiving prenatal care (%)"
-      },
-      "country": {
-        "id": "CU",
-        "value": "Cuba"
-      },
-      "countryiso3code": "CUB",
-      "date": "2024",
-      "value": null,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SH.STA.ANVC.ZS",
-        "value": "Pregnant women receiving prenatal care (%)"
-      },
-      "country": {
-        "id": "CU",
-        "value": "Cuba"
-      },
-      "countryiso3code": "CUB",
-      "date": "2023",
-      "value": null,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SH.STA.ANVC.ZS",
-        "value": "Pregnant women receiving prenatal care (%)"
-      },
-      "country": {
-        "id": "CU",
-        "value": "Cuba"
-      },
-      "countryiso3code": "CUB",
-      "date": "2022",
-      "value": null,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SH.STA.ANVC.ZS",
-        "value": "Pregnant women receiving prenatal care (%)"
-      },
-      "country": {
-        "id": "CU",
-        "value": "Cuba"
-      },
-      "countryiso3code": "CUB",
-      "date": "2021",
-      "value": null,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SH.STA.ANVC.ZS",
-        "value": "Pregnant women receiving prenatal care (%)"
-      },
-      "country": {
-        "id": "CU",
-        "value": "Cuba"
-      },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2020",
       "value": null,
       "unit": "",
@@ -110,12 +30,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2019",
-      "value": 99.1,
+      "value": null,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -126,12 +46,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2018",
-      "value": null,
+      "value": 65.2,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -142,12 +62,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2017",
-      "value": null,
+      "value": 70.2,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -158,10 +78,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2016",
       "value": null,
       "unit": "",
@@ -174,12 +94,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2015",
-      "value": null,
+      "value": 58.6,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -190,12 +110,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2014",
-      "value": 98.5,
+      "value": 63.2,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -206,10 +126,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2013",
       "value": null,
       "unit": "",
@@ -222,12 +142,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2012",
-      "value": 100,
+      "value": 51.2,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -238,12 +158,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2011",
-      "value": 100,
+      "value": 47.9,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -254,12 +174,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2010",
-      "value": 100,
+      "value": 59.6,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -270,12 +190,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2009",
-      "value": 100,
+      "value": null,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -286,12 +206,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2008",
-      "value": null,
+      "value": 36,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -302,12 +222,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2007",
-      "value": 100,
+      "value": null,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -318,12 +238,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2006",
-      "value": null,
+      "value": 30.3,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -334,27 +254,11 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "CU",
-        "value": "Cuba"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "CUB",
+      "countryiso3code": "AFG",
       "date": "2005",
-      "value": 100,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SH.STA.ANVC.ZS",
-        "value": "Pregnant women receiving prenatal care (%)"
-      },
-      "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
-      },
-      "countryiso3code": "DOM",
-      "date": "2025",
       "value": null,
       "unit": "",
       "obs_status": "",
@@ -366,11 +270,11 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "DOM",
-      "date": "2024",
+      "countryiso3code": "AFG",
+      "date": "2004",
       "value": null,
       "unit": "",
       "obs_status": "",
@@ -382,11 +286,27 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "DOM",
-      "date": "2023",
+      "countryiso3code": "AFG",
+      "date": "2003",
+      "value": 16.1,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SH.STA.ANVC.ZS",
+        "value": "Pregnant women receiving prenatal care (%)"
+      },
+      "country": {
+        "id": "AF",
+        "value": "Afghanistan"
+      },
+      "countryiso3code": "AFG",
+      "date": "2002",
       "value": null,
       "unit": "",
       "obs_status": "",
@@ -398,11 +318,11 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "DOM",
-      "date": "2022",
+      "countryiso3code": "AFG",
+      "date": "2001",
       "value": null,
       "unit": "",
       "obs_status": "",
@@ -414,12 +334,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "AF",
+        "value": "Afghanistan"
       },
-      "countryiso3code": "DOM",
-      "date": "2021",
-      "value": null,
+      "countryiso3code": "AFG",
+      "date": "2000",
+      "value": 36.9,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -430,10 +350,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2020",
       "value": null,
       "unit": "",
@@ -446,12 +366,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2019",
-      "value": 98,
+      "value": 75.2,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -462,12 +382,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2018",
-      "value": null,
+      "value": 81.9,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -478,10 +398,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2017",
       "value": null,
       "unit": "",
@@ -494,10 +414,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2016",
       "value": null,
       "unit": "",
@@ -510,10 +430,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2015",
       "value": null,
       "unit": "",
@@ -526,12 +446,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2014",
-      "value": 98,
+      "value": 63.9,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -542,12 +462,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2013",
-      "value": 99.3,
+      "value": 58.7,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -558,10 +478,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2012",
       "value": null,
       "unit": "",
@@ -574,12 +494,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2011",
-      "value": null,
+      "value": 54.6,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -590,12 +510,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2010",
-      "value": null,
+      "value": 52.8,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -606,10 +526,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2009",
       "value": null,
       "unit": "",
@@ -622,10 +542,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2008",
       "value": null,
       "unit": "",
@@ -638,12 +558,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2007",
-      "value": 98.9,
+      "value": 51.7,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -654,12 +574,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2006",
-      "value": 97,
+      "value": 47.7,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -670,10 +590,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "DO",
-        "value": "Dominican Republic"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "DOM",
+      "countryiso3code": "BGD",
       "date": "2005",
       "value": null,
       "unit": "",
@@ -686,11 +606,43 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "HTI",
-      "date": "2025",
+      "countryiso3code": "BGD",
+      "date": "2004",
+      "value": 48.7,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SH.STA.ANVC.ZS",
+        "value": "Pregnant women receiving prenatal care (%)"
+      },
+      "country": {
+        "id": "BD",
+        "value": "Bangladesh"
+      },
+      "countryiso3code": "BGD",
+      "date": "2003",
+      "value": 39.7,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SH.STA.ANVC.ZS",
+        "value": "Pregnant women receiving prenatal care (%)"
+      },
+      "country": {
+        "id": "BD",
+        "value": "Bangladesh"
+      },
+      "countryiso3code": "BGD",
+      "date": "2002",
       "value": null,
       "unit": "",
       "obs_status": "",
@@ -702,12 +654,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "HTI",
-      "date": "2024",
-      "value": null,
+      "countryiso3code": "BGD",
+      "date": "2001",
+      "value": 39.8,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -718,12 +670,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "BD",
+        "value": "Bangladesh"
       },
-      "countryiso3code": "HTI",
-      "date": "2023",
-      "value": null,
+      "countryiso3code": "BGD",
+      "date": "2000",
+      "value": 33.3,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -734,42 +686,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
-      "date": "2022",
-      "value": null,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SH.STA.ANVC.ZS",
-        "value": "Pregnant women receiving prenatal care (%)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2021",
-      "value": null,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SH.STA.ANVC.ZS",
-        "value": "Pregnant women receiving prenatal care (%)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2020",
       "value": null,
       "unit": "",
@@ -782,12 +702,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2019",
-      "value": null,
+      "value": 88.8,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -798,10 +718,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2018",
       "value": null,
       "unit": "",
@@ -814,12 +734,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2017",
-      "value": 91,
+      "value": 83.6,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -830,12 +750,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2016",
-      "value": null,
+      "value": 83.6,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -846,10 +766,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2015",
       "value": null,
       "unit": "",
@@ -862,12 +782,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2014",
-      "value": null,
+      "value": 68.3,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -878,10 +798,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2013",
       "value": null,
       "unit": "",
@@ -894,27 +814,11 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2012",
-      "value": 90.3,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SH.STA.ANVC.ZS",
-        "value": "Pregnant women receiving prenatal care (%)"
-      },
-      "country": {
-        "id": "HT",
-        "value": "Haiti"
-      },
-      "countryiso3code": "HTI",
-      "date": "2011",
       "value": null,
       "unit": "",
       "obs_status": "",
@@ -926,10 +830,26 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
+      "date": "2011",
+      "value": 58.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SH.STA.ANVC.ZS",
+        "value": "Pregnant women receiving prenatal care (%)"
+      },
+      "country": {
+        "id": "NP",
+        "value": "Nepal"
+      },
+      "countryiso3code": "NPL",
       "date": "2010",
       "value": null,
       "unit": "",
@@ -942,10 +862,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2009",
       "value": null,
       "unit": "",
@@ -958,10 +878,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2008",
       "value": null,
       "unit": "",
@@ -974,10 +894,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2007",
       "value": null,
       "unit": "",
@@ -990,12 +910,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2006",
-      "value": 84.5,
+      "value": 43.7,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1006,10 +926,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "HT",
-        "value": "Haiti"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "HTI",
+      "countryiso3code": "NPL",
       "date": "2005",
       "value": null,
       "unit": "",
@@ -1022,11 +942,11 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
-      "date": "2025",
+      "countryiso3code": "NPL",
+      "date": "2004",
       "value": null,
       "unit": "",
       "obs_status": "",
@@ -1038,11 +958,11 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
-      "date": "2024",
+      "countryiso3code": "NPL",
+      "date": "2003",
       "value": null,
       "unit": "",
       "obs_status": "",
@@ -1054,11 +974,11 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
-      "date": "2023",
+      "countryiso3code": "NPL",
+      "date": "2002",
       "value": null,
       "unit": "",
       "obs_status": "",
@@ -1070,12 +990,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
-      "date": "2022",
-      "value": null,
+      "countryiso3code": "NPL",
+      "date": "2001",
+      "value": 27.9,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1086,12 +1006,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "NP",
+        "value": "Nepal"
       },
-      "countryiso3code": "JAM",
-      "date": "2021",
-      "value": null,
+      "countryiso3code": "NPL",
+      "date": "2000",
+      "value": 27,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1102,10 +1022,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
       "date": "2020",
       "value": null,
       "unit": "",
@@ -1118,12 +1038,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
       "date": "2019",
-      "value": null,
+      "value": 91.2,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1134,12 +1054,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
       "date": "2018",
-      "value": null,
+      "value": 86.2,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1150,10 +1070,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
       "date": "2017",
       "value": null,
       "unit": "",
@@ -1166,10 +1086,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
       "date": "2016",
       "value": null,
       "unit": "",
@@ -1182,10 +1102,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
       "date": "2015",
       "value": null,
       "unit": "",
@@ -1198,10 +1118,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
       "date": "2014",
       "value": null,
       "unit": "",
@@ -1214,12 +1134,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
       "date": "2013",
-      "value": null,
+      "value": 73.1,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1230,10 +1150,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
       "date": "2012",
       "value": null,
       "unit": "",
@@ -1246,12 +1166,12 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
       "date": "2011",
-      "value": 97.7,
+      "value": null,
       "unit": "",
       "obs_status": "",
       "decimal": 0
@@ -1262,10 +1182,10 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
       "date": "2010",
       "value": null,
       "unit": "",
@@ -1278,43 +1198,11 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
       "date": "2009",
-      "value": 99,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SH.STA.ANVC.ZS",
-        "value": "Pregnant women receiving prenatal care (%)"
-      },
-      "country": {
-        "id": "JM",
-        "value": "Jamaica"
-      },
-      "countryiso3code": "JAM",
-      "date": "2008",
-      "value": 99,
-      "unit": "",
-      "obs_status": "",
-      "decimal": 0
-    },
-    {
-      "indicator": {
-        "id": "SH.STA.ANVC.ZS",
-        "value": "Pregnant women receiving prenatal care (%)"
-      },
-      "country": {
-        "id": "JM",
-        "value": "Jamaica"
-      },
-      "countryiso3code": "JAM",
-      "date": "2007",
       "value": null,
       "unit": "",
       "obs_status": "",
@@ -1326,10 +1214,42 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
+      "date": "2008",
+      "value": 56,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SH.STA.ANVC.ZS",
+        "value": "Pregnant women receiving prenatal care (%)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2007",
+      "value": 60.9,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SH.STA.ANVC.ZS",
+        "value": "Pregnant women receiving prenatal care (%)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
       "date": "2006",
       "value": null,
       "unit": "",
@@ -1342,12 +1262,92 @@
         "value": "Pregnant women receiving prenatal care (%)"
       },
       "country": {
-        "id": "JM",
-        "value": "Jamaica"
+        "id": "PK",
+        "value": "Pakistan"
       },
-      "countryiso3code": "JAM",
+      "countryiso3code": "PAK",
       "date": "2005",
-      "value": 90.5,
+      "value": 36,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SH.STA.ANVC.ZS",
+        "value": "Pregnant women receiving prenatal care (%)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2004",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SH.STA.ANVC.ZS",
+        "value": "Pregnant women receiving prenatal care (%)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2003",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SH.STA.ANVC.ZS",
+        "value": "Pregnant women receiving prenatal care (%)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2002",
+      "value": null,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SH.STA.ANVC.ZS",
+        "value": "Pregnant women receiving prenatal care (%)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2001",
+      "value": 43.3,
+      "unit": "",
+      "obs_status": "",
+      "decimal": 0
+    },
+    {
+      "indicator": {
+        "id": "SH.STA.ANVC.ZS",
+        "value": "Pregnant women receiving prenatal care (%)"
+      },
+      "country": {
+        "id": "PK",
+        "value": "Pakistan"
+      },
+      "countryiso3code": "PAK",
+      "date": "2000",
+      "value": null,
       "unit": "",
       "obs_status": "",
       "decimal": 0

@@ -1,5 +1,5 @@
 ---
-title: "Evaluating the link between neonatal and pediatric mortality rates and mothers receiving prenatal care in the Caribbean"
+title: "Evaluating the link between neonatal and pediatric mortality rates and mothers receiving prenatal care in South Asia"
 subtitle: "DATASCI 350: Data Science Computing"
 author:
   - "Joanna Yao"
@@ -35,11 +35,11 @@ Aim for 1,500 to 2,500 words, not counting code.
 
 The primary questions were: "How does the percentage of women receiving prenatal care, as well as child and infant mortality rates, change over time"?, 
 with a focus on looking more closely at the correlation between the mortality metrics and the percentage of women receiving prenatal care. We were interested 
-in narrowing our analysis to Dominician Republican, Haiti, Cuba, and Jamaica, from 2005 to up to 2024. We would like to determine how those indicators have changed over the twenty-first century.
+in narrowing our analysis to Afghanistan, Bangladesh, Nepal, and Pakistan, from 2005 to up to 2019/2020. We would like to determine how those indicators have changed over the twenty-first century.
 especially given the advancements in medicine and science towards improving maternal outcomes. 
 
 The research question is worth inquiring because while such advancments exist today, there potentially are still global disparities in prenatal care education and accessibility, 
-given each country's unique healthcare infrastructure and economic stability. Women in the Caribbean regions tend to be predisposed to barriers such as stigma and discrimination and 
+given each country's unique healthcare infrastructure and economic stability. Women in the Southeast Asia may be predisposed to barriers such as stigma and discrimination and 
 financial and geographical barriers to specialized clinics for labs and ultrasounds. These factors may potentially impact child health, so we were motivated to investigate that by 
 looking at the mortality rates. We found out how the percentage of women who received prenatal care changed in these countries across the years, as well as [XYZ]
 
@@ -54,6 +54,13 @@ Describe your data. Answer these questions.
 Say how the data reached this report. The script in `scripts/pull_data.py`
 called the API once and saved the response to `data/raw/`. This report
 reads that saved copy. It never calls the API itself.
+
+
+Our data came from the World Bank Indicators API and used indicators for percentage of pregnant mothers who received prenatal care and mortality rates for newborns (28 days or less), infants (1 year or less), and children (5 years or less). We wanted to explore the general trend in the Caribbean, so we chose the 4 most populated independent countries in the region: Haiti, Cuba, the Dominican Republic, and Jamaica. Our data covers the period 2005 to 2025.
+
+The cleaned data contains [X] rows with [X] values missing. Most notably, the years [X] for [X countries] are missing for prenatal care percentage.
+
+The data reached the report by reading the data/raw/ folder, which received the data as csv and JSON files from scripts/pull_data.py scripts, which called the API with our specified indicators, years of interest, and countries.
 
 # Methods
 
@@ -89,27 +96,26 @@ for c in df["country"].unique():
 
 plt.xlabel("Year")
 plt.ylabel("Percentage of women who received prenatal care")
-plt.title ("Trends in the percentage of women who received prenatal care from 2005-2019 in the Caribbean")
+plt.title ("Trends in the percentage of women who received prenatal care from 2005-2019 in South Asia")
 plt.legend()
 plt.show()
 
 ```
-Amongst all the Caribbean countries studied, Cuba has for majority of the time period the highest percentage of women receiving
-prenatal care, with also it reporting that 100% of women receive prenatal care. The lowest reported percentage in this visualization is Haiti, with a reported percentage of 84.5%. 
-Overall, this suggests that the majority of women in these countries have access to prenatal care and have reeived it. There are initial increases in the percentage of women receiving prenatal care for the other countries as well. 
-However, all countries, with the exception of Haiti, demonstrate a decrease in that percentage at some point, and the most recent percentages
-for those countries has not returned to pre-decline levels completely, indicating that the rate has not recovered and still remains lower. The data regarding the percentages in prenatal care also remains 
-limited for Haiti (2006-2017) and Jamaica (2006-2011), with both of those countries also having the least amount of collected data per year. 
+
+For the South Asian countries studied here, the percentage of women receiving prenatal care has increased, with Bangladesh, Pakistan, 
+and Nepal all nearly doubling their initial percentage by 2018. The increase is not consistent; for example, between 2000-2003, there 
+were sharp decrease in the percentage of women receiving prenatal care in Afghanistan, which could reflect various social or economic
+factors during that time. It also appears that by 2018, the countries have accomplished percentages between 65-91%, suggesting that 
+majority of women do receive prenatal care. 
 
 Your report needs at least two visualisations. Add the second one here.
 
 # Limitations
 
-A limitation that is worthy of noticing is that within the prenatal care data, the data is available only until 2019 for Haiti and Cuba. 
-Also, not every year from 2005/2006 until then has a percentage. It affects our comparison because for those years where data is missing, 
-it is challenging to draw conclusions on whether certain countries have higher/lower percentages at particular times, as well as hard to
-make 100%-confident assumptions about overall trends. 
-
+A limitation that is worthy of noticing is that within the prenatal care data, the data is available only until 2018 for Afghanistan. 
+Also, not every year from 2000 has a percentage of women reported. For example,in Afghanistan, the years 2004-2005, 2007, 2009, 2013, 2016, and 2019
+do not have data to report for the metrics. It affects our comparison because for those years where data is missing, it is challenging to draw conclusions
+on whether certain countries have higher/lower percentages at particular times, as well as hard to make 100%-confident assumptions about overall trends. 
 
 Be honest about what your data and your method cannot tell you.
 

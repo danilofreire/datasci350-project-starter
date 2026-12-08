@@ -35,13 +35,13 @@ Aim for 1,500 to 2,500 words, not counting code.
 
 The primary questions were: "How does the percentage of women receiving prenatal care, as well as child and infant mortality rates, change over time"?, 
 with a focus on looking more closely at the correlation between the mortality metrics and the percentage of women receiving prenatal care. We were interested 
-in narrowing our analysis to the Caribbean countries, from 2005 to 2024. We would like to determine how those indicators have changed over the twenty-first century.
+in narrowing our analysis to Dominician Republican, Haiti, Cuba, and Jamaica, from 2005 to up to 2024. We would like to determine how those indicators have changed over the twenty-first century.
 especially given the advancements in medicine and science towards improving maternal outcomes. 
 
 The research question is worth inquiring because while such advancments exist today, there potentially are still global disparities in prenatal care education and accessibility, 
 given each country's unique healthcare infrastructure and economic stability. Women in the Caribbean regions tend to be predisposed to barriers such as stigma and discrimination and 
 financial and geographical barriers to specialized clinics for labs and ultrasounds. These factors may potentially impact child health, so we were motivated to investigate that by 
-looking at the mortality rates. We found [INSERT XYZ]
+looking at the mortality rates. We found out how the percentage of women who received prenatal care changed in these countries across the years, as well as [XYZ]
 
 # Data
 
@@ -66,7 +66,7 @@ advanced method used incorrectly. Choose the method that fits your
 question.
 
 First, we wanted to observe trends in the percentage of women who received prenatal care in these countries. We did this 
-by plotting a line graph showing % of women who received prenatal care to year, based on each country. That is shown in @first-figure.  
+by plotting a line graph showing the percentage of women who received prenatal care to year, based on each country. That is shown in @fig-first.  
 
 
 # Results
@@ -85,7 +85,7 @@ df = pd.read_csv("data/raw/prenatal_care_percentage.csv")
 plt.figure()
 for c in df["country"].unique(): 
   d = df[df["country"] == c].sort_values("year")
-  plt.plot(d["year"],d["value"],label=c)
+  plt.plot(d["year"],d["value"],label=c,marker="o")
 
 plt.xlabel("Year")
 plt.ylabel("Percentage of women who received prenatal care")
@@ -94,10 +94,22 @@ plt.legend()
 plt.show()
 
 ```
+Amongst all the Caribbean countries studied, Cuba has for majority of the time period the highest percentage of women receiving
+prenatal care, with also it reporting that 100% of women receive prenatal care. The lowest reported percentage in this visualization is Haiti, with a reported percentage of 84.5%. 
+Overall, this suggests that the majority of women in these countries have access to prenatal care and have reeived it. There are initial increases in the percentage of women receiving prenatal care for the other countries as well. 
+However, all countries, with the exception of Haiti, demonstrate a decrease in that percentage at some point, and the most recent percentages
+for those countries has not returned to pre-decline levels completely, indicating that the rate has not recovered and still remains lower. The data regarding the percentages in prenatal care also remains 
+limited for Haiti (2006-2017) and Jamaica (2006-2011), with both of those countries also having the least amount of collected data per year. 
 
 Your report needs at least two visualisations. Add the second one here.
 
 # Limitations
+
+A limitation that is worthy of noticing is that within the prenatal care data, the data is available only until 2019 for Haiti and Cuba. 
+Also, not every year from 2005/2006 until then has a percentage. It affects our comparison because for those years where data is missing, 
+it is challenging to draw conclusions on whether certain countries have higher/lower percentages at particular times, as well as hard to
+make 100%-confident assumptions about overall trends. 
+
 
 Be honest about what your data and your method cannot tell you.
 
@@ -115,6 +127,10 @@ what you would need in order to go further.
 
 # Use of AI
 
+Claude was used for @fig-first to learn how to add points on the graph in addition to lines, 
+and it suggested the usage of marker, which was accepted and understood to indicate that 
+points were desired for the visualization (editing/refining code). 
+
 State how your group used AI tools. Name each tool. Say which parts of
 the work it touched, for example drafting code, debugging an error, or
 editing prose.
@@ -125,6 +141,8 @@ Every group member must be able to explain any part of this submission.
 
 Say who did what. One or two sentences per person is enough.
 
+- Joanna: I wrote the introduction section and did the code visualization for the first figure, as well as its description. 
+I also contributed to the limitations and AI statement. 
 - First group member: wrote the pull script, cleaned the data.
 - Second group member: built the figures, wrote the results section.
 - Third group member: set up the container, edited the final report.

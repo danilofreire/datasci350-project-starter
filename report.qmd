@@ -35,7 +35,7 @@ Aim for 1,500 to 2,500 words, not counting code.
 
 The primary questions were: "How does the percentage of women receiving prenatal care, as well as child and infant mortality rates, change over time"?, 
 with a focus on looking more closely at the correlation between the mortality metrics and the percentage of women receiving prenatal care. We were interested 
-in narrowing our analysis to Afghanistan, Bangladesh, Nepal, and Pakistan, from 2005 to up to 2024. We would like to determine how those indicators have changed over the twenty-first century.
+in narrowing our analysis to Afghanistan, Bangladesh, Nepal, and Pakistan, from 2005 to up to 2019/2020. We would like to determine how those indicators have changed over the twenty-first century.
 especially given the advancements in medicine and science towards improving maternal outcomes. 
 
 The research question is worth inquiring because while such advancments exist today, there potentially are still global disparities in prenatal care education and accessibility, 

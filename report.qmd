@@ -58,13 +58,23 @@ specified indicators, years of interest, and countries (called by executing the 
 
 # Methods
 
-Explain what you did with the data, in plain language, before the code
-shows how you did it.
+We first loaded the retrieved CSV files using pandas and then examined the dimensions of each dataset to determine the number of observations. 
+We checked for any remaining missing values and duplicate country-year observations to ensure that the datasets were suitable for merging.
 
-The rubric does not reward complicated statistics. A careful set of
-descriptive statistics, correctly interpreted, scores better than an
-advanced method used incorrectly. Choose the method that fits your
-question.
+We then used DuckDB to combine the four separate datasets through LEFT JOIN operations in the script clean_data.py and used prenatal care as the starting table since 
+it was our main variable of interest. The observations were matched using both the country code and year to ensure that the measurements 
+corresponded to the same country and year. The value columns were renamed to distinguish each of the four indicators. We checked for 
+missing values again following the merge, which resulted in a total of 38 matched country-year observations across Afghanistan, Bangladesh, 
+Nepal, and Pakistan. We saved the combined dataset as data/processed/combined_data.csv
+
+We then used DuckDB GROUP BY and AVG() functions to calculate country averages and then counted the number of available observations for each country.
+Each available observation contributed equally to the calculation of the averages. We also used pandas' .describe() function to calculate summary statistics, 
+including the mean, median, standard deviation, quartiles, minimum, and maximum. This allowed us to examine differences between countries and better understand 
+the distribution and variability of each indicator across the combined dataset.
+
+Lastly, we used pandas to calculate Pearson correlation coefficients between prenatal care coverage and each of the three mortality indicators. 
+We chose this method to examine the strength and direction of the linear relationships and determine whether higher prenatal care coverage was associated with 
+lower mortality rates. However, this method was used to identify associations rather than establish a causal relationship between the variables.
 
 First, we wanted to observe trends in the percentage of women who received prenatal care in these countries. We did this 
 by plotting a line graph showing the percentage of women who received prenatal care to year, based on each country. That is shown in @fig-first.
@@ -197,6 +207,16 @@ correlations = combined[
 print("\nCorrelation with prenatal care:")
 print(correlations["prenatal_care"].round(3))
 ```
+Across the 38-country year observations, the average prenatal care coverage
+was 55.56% with values ranging from 16.10% to 91.20%, which indicates there 
+is significant variation across the observations. Among the three mortality 
+indicators, under=five mortality exhibited the greatest variability with a 
+standard deviation of 25.17 deaths per 1000 live births. The negative correlation
+coefficients indicate that as the percentage of women recieving prenatal care
+increases in South Asian countries included in the dataset, mortality rates 
+tend to be lower. This association however does not necessarily indicate a 
+causal relationship. It is also important to note that the countries with more
+observations contributed more to the overall averages.
 
 # Limitations
 
@@ -244,6 +264,8 @@ Claude was used for @fig-first to learn how to add points on the graph in additi
 and it suggested the usage of marker, which was accepted and understood to indicate that 
 points were desired for the visualization (editing/refining code). 
 
+ChatGPT was used to check for grammatical errors and improve clarity for the methods and statistical analysis sections.
+
 State how your group used AI tools. Name each tool. Say which parts of
 the work it touched, for example drafting code, debugging an error, or
 editing prose.
@@ -259,4 +281,5 @@ I also contributed to the limitations and AI statement.
 - Elijah: I set up the repository, edited pull.py, and executed the API call for the data. I also wrote the data description and tested other's members code chunks to ensure reproducibility.
 - Julian: I added the second visualization comparing prenatal care coverage with neonatal, infant, and under five mortality
 rates. I interpreted the statistical results and contributed to the methods section and conclusion.
-- Third group member: set up the container, edited the final report.
+- Ryan: I cleaned and merged datasets using pandas and DuckDB, performed the statistical and correlation analyses, and added into report.
+I also wrote Methods sections and added to statistical results section. 
